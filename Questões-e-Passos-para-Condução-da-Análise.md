@@ -12,7 +12,7 @@
 * **4.4. Feminicidio Consumado**;
 * **4.5. Feminicidio Tentado**;
 
-### 5. Qual é a variância dos indicadores de ameaça e Lesão Corporal?
+### 5. Quando os indicadores de ameaça aumentam o numero de Lesão Corporal também aumenta?
 ### 6. Qual tipo de violência tem maior indíce na fronteira-oeste do estado?
 ### 7. Considerando os indicadores de Feminicidio Consumado, qual municpio da fronteira-oeste apresenta maior número. Os indíces aumentaram em 2020 comparado ao ano de 2019?
 ***

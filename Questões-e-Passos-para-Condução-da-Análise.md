@@ -23,3 +23,5 @@
 * ### Comparação mês a mês dos indicadores dos dois anos por tipo de violência;
 * ### Classificação dos indicadores gerais por semestres;
 * ### Análise dos índicadores de Alegrete com municípios da fronteira oeste.
+***
+# As perguntas aqui apresentadas, são respondidas na pagina de [Gráficos: Resultados Obitidos da Análise](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Gr%C3%A1ficos:-Resultados-Obtidos-da-An%C3%A1lise).

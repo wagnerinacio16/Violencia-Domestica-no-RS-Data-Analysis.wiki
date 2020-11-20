@@ -5,4 +5,4 @@
 
 * ## [Questões e Passos para Condução da Análise](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Quest%C3%B5es-e-Passos-para-Condu%C3%A7%C3%A3o-da-An%C3%A1lise)
 
-[Ferramentas e Bibibliotecas Utilizadas](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Ferramentas-e-Bibliotecas-utilizadas)
+* ## [Ferramentas e Bibibliotecas Utilizadas](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Ferramentas-e-Bibliotecas-utilizadas)

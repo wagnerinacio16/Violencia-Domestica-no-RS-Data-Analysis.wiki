@@ -8,4 +8,6 @@
 * ## [Ferramentas e Bibibliotecas Utilizadas](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Ferramentas-e-Bibliotecas-utilizadas)
 
 * ## [Notebook: Limepza, Normalização e Exploração dos Dados](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/blob/main/trab1-Saimon-Wagner.ipynb)
-* ## [Gráficos: Resultados Obitidos da Análise](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Gr%C3%A1ficos:-Resultados-Obtidos-da-An%C3%A1lise)
+* ## [Resultados Obitidos da Análise](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Resultados-Obtidos-da-An%C3%A1lise)
+
+

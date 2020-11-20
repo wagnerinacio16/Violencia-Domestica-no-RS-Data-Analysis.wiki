@@ -1,2 +1,6 @@
-* ### [Questões e Passos para Condução da Análise](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Quest%C3%B5es-e-Passos-para-Condu%C3%A7%C3%A3o-da-An%C3%A1lise)
-* ### [Análise da violência contra a mulher no período pré pandêmico e pandêmico no estado do Rio Grande do Sul, Brasil](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/An%C3%A1lise-da-viol%C3%AAncia-contra-a-mulher-no-per%C3%ADodo-pr%C3%A9-pand%C3%AAmico-e-pand%C3%AAmico-no-estado-do-Rio-Grande-do-Sul,-Brasil)
+### Análise da violência contra a mulher no período pré-pandêmico e pandêmico no estado do Rio Grande do Sul, Brasil
+
+
+* ## [Motivação e Contextualização da Análise](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Quest%C3%B5es-e-Passos-para-Condu%C3%A7%C3%A3o-da-An%C3%A1lise)
+
+* ## [Questões e Passos para Condução da Análise](https://github.com/wagnerinacio16/Violencia-Domestica-no-RS-Data-Analysis/wiki/Quest%C3%B5es-e-Passos-para-Condu%C3%A7%C3%A3o-da-An%C3%A1lise)
